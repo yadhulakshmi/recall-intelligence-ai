@@ -1,0 +1,15 @@
+﻿{
+  "sha256": "94a6edd978245a3830edac649ca5bd796e1d225139932ca0f3739d000b4b994b",
+  "downloads": [
+    {
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+      "resolved": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+      "utc": "2026-12-26T11:23:53.907154+00:00"
+    },
+    {
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt",
+      "resolved": "https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt",
+      "utc": "2026-12-26T11:23:54.027020+00:00"
+    }
+  ]
+}
